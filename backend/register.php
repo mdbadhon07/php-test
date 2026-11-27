@@ -1,9 +1,10 @@
 <?php
 
-$servername = "localhost";
+$servername = "127.0.0.1";
 $username = "root";
 $password = "";
-$dbname = "test_user_manage";
+$dbname = "user_db";
+$port = 3306;
 $qAlert = "";
 $result = [];
 
